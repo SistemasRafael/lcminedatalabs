@@ -1,7 +1,7 @@
 INSERT INTO `arg_metodos` (`metodo_id`, `tipo_id`, `nombre`, `nombre_largo`, `activo`, `u_id`, `color`, `volumen`, `elemento`) VALUES 
-(36, 1, 'CN_Hot_Au', 'Cianuro caliente para Oro', 1, 82, 'btn btn-secondary', 0, 'Au_ppm'),
+(36, 1, 'CN_Hot_Au', 'Cianuro caliente para Oro', 1, 82, 'btn btn-primary', 0, 'Au_ppm'),
 (37, 1, 'CN_Hot_Ag', 'Cianuro caliente para Plata', 1, 82, 'btn btn-secondary', 0, 'Ag_ppm'),
-(38, 1, 'CN_Hot_Acu', 'Cianuro caliente para Cobre', 1, 82, 'btn btn-secondary', 0, 'Acu_ppm');
+(38, 1, 'CN_Hot_Acu', 'Cianuro caliente para Cobre', 1, 82, 'btn btn btn-success', 0, 'Acu_ppm');
 
 INSERT INTO `arg_controles_duplicados` (`unidad_id`, `material_id`, `nombre`, `control_id`, `ley_baja_min`, `ley_baja_max`, `ley_media_min`, `ley_media_max`, `ley_alta_min`, `ley_alta_max`, `porc_ley_baja_min`, `porc_ley_baja_max`, `porc_ley_media_min`, `porc_ley_media_max`, `porc_ley_alta_min`, `porc_ley_alta_max`, `metodo_id`, `activo`, `u_id`) VALUES
 (2, 1, 'Duplicado de Ensaye', 3, 0.000000, 0.100000, 0.100000, 0.299999, 0.300000, 100.000000, 0.000000, 32.000000, 0.000000, 20.000000, 0.000000, 20.000000, 36, 1, 5),

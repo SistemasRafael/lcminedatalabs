@@ -186,9 +186,8 @@ if (isset($_GET['trn_id'])){
                                                                         '' as control
                                                                     FROM
                                                                         arg_ordenes_muestrasRecheck ot
-                                                                    WHERE 
-                                                                       ot.tipo_id = 0  
-                                                                       AND ot.trn_id_rel = ".$trn_id
+                                                                    WHERE ot.tipo_id = 0 AND ot.trn_id_rel = $trn_id
+                                                                    ORDER BY ot.muestra_geologia ASC"
                                                                     ) or die(mysqli_error($mysqli));
                                     }
                                     else{
@@ -205,7 +204,8 @@ if (isset($_GET['trn_id'])){
                                                                         ot.control
                                                                     FROM
                                                                         ordenes_transacciones ot
-                                                                    WHERE ot.tipo_id = 0  AND ot.trn_id_batch = ".$trn_id
+                                                                    WHERE ot.tipo_id = 0  AND ot.trn_id_batch = $trn_id
+                                                                    ORDER BY ot.muestra_geologia ASC"
                                                                     ) or die(mysqli_error($mysqli));
                                     }
                                 }

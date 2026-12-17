@@ -312,22 +312,22 @@ if (isset($_GET['trn_id_abs'])){
                         else
                             {
                                 $html_det.="<tr>";
-                                                $html_det.="<td align='left' >".$row['posicion']."</td>";
-                                                $html_det.="<td align='left' >".$row['folio_interno']."</td>";
-                                                $html_det.="<td align='left' >".$row['muestra_geologia']."</td>";
-                                                //$html_det.="<td align='left' >".$row['tipo_id']."</td>";
-                                                $html_det.="<td align='left' >".$row['control']."</td>";
-                                                //$html_det.="<td align='left' >".$row['material_id']."</td>";
-                                                $html_det.="<td align='left' >".number_format($row['absorcion'], 3, '.', '')."</td>";  
-                                                $html_det.="<td align='left' >".number_format($row['porcentaje'], 3, '.', '')."</td>";
-                                                $html_det.="<td align='left' >".number_format($row['minimo'], 3, '.', '')."</td>"; 
-                                                $html_det.="<td align='left' >".number_format($row['maximo'], 3, '.', '')."</td>"; 
-                                                $html_det.="<td align='left' >".$row['reensaye']."</td>";                                       
-                                                $html_det.="<td align='left' >".number_format($row['absorcion_ag'], 3, '.', '')."</td>";  
-                                                $html_det.="<td align='left' >".number_format($row['minimo_ag'], 3, '.', '')."</td>"; 
-                                                $html_det.="<td align='left' >".number_format($row['maximo_ag'], 3, '.', '')."</td>"; 
-                                                $html_det.="<td align='left' >".$row['reensaye_ag']."</td>";                       
-                                         $html_det.= "</tr>";
+                                $html_det.="<td align='left' >".$row['posicion']."</td>";
+                                $html_det.="<td align='left' >".$row['folio_interno']."</td>";
+                                $html_det.="<td align='left' >".$row['muestra_geologia']."</td>";
+                                //$html_det.="<td align='left' >".$row['tipo_id']."</td>";
+                                $html_det.="<td align='left' >".$row['control']."</td>";
+                                //$html_det.="<td align='left' >".$row['material_id']."</td>";
+                                $html_det.="<td align='left' >".number_format($row['absorcion'], 3, '.', '')."</td>";  
+                                $html_det.="<td align='left' >".number_format($row['porcentaje'], 3, '.', '')."</td>";
+                                $html_det.="<td align='left' >".number_format($row['minimo'], 3, '.', '')."</td>"; 
+                                $html_det.="<td align='left' >".number_format($row['maximo'], 3, '.', '')."</td>"; 
+                                $html_det.="<td align='left' >".$row['reensaye']."</td>";                                       
+                                $html_det.="<td align='left' >".number_format($row['absorcion_ag'], 3, '.', '')."</td>";  
+                                $html_det.="<td align='left' >".number_format($row['minimo_ag'], 3, '.', '')."</td>"; 
+                                $html_det.="<td align='left' >".number_format($row['maximo_ag'], 3, '.', '')."</td>"; 
+                                $html_det.="<td align='left' >".$row['reensaye_ag']."</td>";                       
+                                $html_det.= "</tr>";
                             }            
                }
             }   
