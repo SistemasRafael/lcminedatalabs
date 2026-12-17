@@ -39,16 +39,16 @@
     <div>
         <div class="col-md-3 col-lg-2">
             <label for="fecha_inicial_ex"><b>DESDE</b></label>
-            <input type='date' class='form-control' name='fecha_inicial_ex' id='fecha_inicial_ex' value="<? echo $fecha_inicial; ?>" placeholder="">
+            <input type='date' class='form-control' name='fecha_inicial_ex' id='fecha_inicial_ex' value="<?php  echo $fecha_inicial; ?>" placeholder="">
         </div>
         <div class="col-md-3 col-lg-2">
             <label for="fecha_final_ex"><b>HASTA</b></label>
-            <input type="date" class="form-control" name='fecha_final_ex' id='fecha_final_ex' value="<? echo $fecha_final; ?>" placeholder="">
+            <input type="date" class="form-control" name='fecha_final_ex' id='fecha_final_ex' value="<?php  echo $fecha_final; ?>" placeholder="">
         </div>
     </div>
     <div class="col-md-2 col-lg-1">
         <label for="export"></label><br /><br />
-        <button type='button' class='btn btn-success' name='export' id='export' onclick="exportar_listado(<? echo $unidad_id; ?>)"> <span class="fa fa-file-excel-o fa-2x"> Exportar</span>
+        <button type='button' class='btn btn-success' name='export' id='export' onclick="exportar_listado(<?php  echo $unidad_id; ?>)"> <span class="fa fa-file-excel-o fa-2x"> Exportar</span>
         </button>
     </div>
     <br /><br />

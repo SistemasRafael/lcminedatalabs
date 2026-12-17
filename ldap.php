@@ -4,24 +4,27 @@ require_once("config.php");
 
 function ActiveDirectoryAuthentication($user, $pass)
 {
-    $ldapconn = ldap_connect("ldap://SA-DC-HSTR01.hstr.local:389"); 
-    ldap_set_option($ldapconn, LDAP_OPT_PROTOCOL_VERSION, 3);
-    ldap_set_option($ldapconn, LDAP_OPT_REFERRALS, 0);
+    try {
+        $ldapconn = ldap_connect("ldap://SA-DC-HSTR01.hstr.local:389"); 
+        ldap_set_option($ldapconn, LDAP_OPT_PROTOCOL_VERSION, 3);
+        ldap_set_option($ldapconn, LDAP_OPT_REFERRALS, 0);
 
-    //FORMATO CORRECTO
-    $ldaprdn   = 'HSTR\\' . trim($user); // ej: rafael.flores
-    $ldappass = trim($pass);
+        $ldaprdn   = 'HSTR\\' . trim($user); // ej: rafael.flores
+        $ldappass = trim($pass);
 
-    $ldapbind = ldap_bind($ldapconn, $ldaprdn, $ldappass);
+        $ldapbind = @ldap_bind($ldapconn, $ldaprdn, $ldappass);
 
-    if (!$ldapbind) {
-        echo "LDAP ERROR: " . ldap_error($ldapconn);
+        if (!$ldapbind) {
+            ldap_close($ldapconn);
+            return false;
+        }
+
         ldap_close($ldapconn);
+        return true;
+    } catch (Exception $e) {
+        error_log("LDAP ERROR: " . $e->getMessage());
         return false;
     }
-    
-    ldap_close($ldapconn);
-    return true;
 }
 
 function GetUserInformation($user, $pass)

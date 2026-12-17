@@ -20,7 +20,6 @@ else {
                                         AND u.clave = '".$pass."'");
         $existe_extu = $existe_ext->fetch_array(MYSQLI_ASSOC);
         if ($existe_extu <> ''){
-            session_start();
             $_SESSION["LoggedIn"] = 1;
             $_SESSION["user"] = $usr;
             $_SESSION["autentica"] = "SIP";  
@@ -52,7 +51,6 @@ else {
     }
     else {
         $usuario = GetUserInformation($usr, $passw);
-        session_start();
         $_SESSION["LoggedIn"] = 1;
         $_SESSION["user"] = $usuario;
         $_SESSION["autentica"] = "SIP";  
